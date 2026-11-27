@@ -1,0 +1,5 @@
+chunk_size,chunk_overlap,num_chunks,min_caracteres,media_caracteres,max_caracteres
+300,50,10,165,214.4,273
+500,100,7,121,304.9,456
+800,150,4,422,530.5,631
+1000,200,4,422,530.5,631
